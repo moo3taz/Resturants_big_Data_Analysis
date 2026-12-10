@@ -63,15 +63,7 @@ Working with 11M+ rows in **DirectQuery** mode required specific tuning to keep 
 
 ---
 
-## 📸 Dashboard Preview
 
-> *Tip: Upload screenshots of your Power BI dashboard into a `/screenshots` folder in your repository and link them below.*
-
-```markdown
-![Overview Dashboard](screenshots/overview_dashboard.png)
-```
-
----
 
 ## 🚀 How to Reproduce
 
@@ -85,8 +77,3 @@ Working with 11M+ rows in **DirectQuery** mode required specific tuning to keep 
 
 ---
 
-## 📬 Contact
-
-Feel free to connect or reach out if you have questions about the data pipeline or dashboard design!
-- **LinkedIn:** [Your LinkedIn Profile Link]
-- **GitHub:** [Your GitHub Profile Link]
