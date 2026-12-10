@@ -1,0 +1,106 @@
+{
+  "name": "Restaurant Warm Clean",
+  "dataColors": [
+    "#C2703D",
+    "#3F6C8F",
+    "#6B8E5A",
+    "#D9A441",
+    "#8A5A7A",
+    "#3E8E8A",
+    "#A85B4B",
+    "#7A6B4F"
+  ],
+  "foreground": "#1F1B16",
+  "foregroundNeutralSecondary": "#6B6155",
+  "background": "#F7F4EF",
+  "backgroundLight": "#FFFFFF",
+  "backgroundNeutral": "#FFFFFF",
+  "tableAccent": "#C2703D",
+  "good": "#6B8E5A",
+  "neutral": "#D9A441",
+  "bad": "#A85B4B",
+  "textClasses": {
+    "callout": {
+      "fontSize": 32,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F1B16"
+    },
+    "title": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F1B16"
+    },
+    "header": {
+      "fontSize": 12,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1F1B16"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#4A4238"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#1F1B16"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "alignment": "left",
+            "fontSize": 12
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#1F1B16"
+              }
+            },
+            "fontSize": 28
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#6B6155"
+              }
+            },
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  }
+}
